@@ -9,7 +9,9 @@ Due to our anonymization, we do not provide any demographic data, and hence, no 
 
 
 ## Authors
-- [Anonymized]
+- Jonas Stromberg, Fraunhofer IGD & ATHENE - National Research Center for Applied Cybersecurity
+- Ruth Hartmann, Fraunhofer IGD
+- Jörn Kohlhammer, TU Darmstadt & Fraunhofer IGD & ATHENE - National Research Center for Applied Cybersecurity
 
 
 ## Repository Overview
