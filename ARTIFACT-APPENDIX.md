@@ -82,4 +82,4 @@ To run our scripts, you will need to set up a virtual environment for python and
 
 ### Accessibility
 
-The repository is available here: https://doi.org/10.7910/DVN/K0UIQJ.
+The repository is available here: https://github.com/fraunhofer-igd-iva/app-metadata-preferences.
